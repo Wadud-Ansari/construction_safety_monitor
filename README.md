@@ -4,7 +4,7 @@ Detects missing helmets and high-visibility vests in construction-site video usi
 tracks each worker, and (offline) adds a short description of each incident with a small
 vision-language model. Includes an INT8 quantization study for CPU deployment.
 
-**Live demo:** <add your streamlit.app link>
+**Live demo:** https://wadudconstructionsafetymonitor.streamlit.app/
 
 ## Pipeline
 
